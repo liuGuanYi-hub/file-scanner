@@ -1,5 +1,9 @@
 # file-scanner — C++ 多线程文件扫描器（v2.0）
 
+[![CI](https://github.com/liuGuanYi-hub/file-scanner/actions/workflows/ci.yml/badge.svg)](https://github.com/liuGuanYi-hub/file-scanner/actions/workflows/ci.yml)
+
+> 面向 C++ 实习面试的作品：Clean Architecture 三层架构 + 有界线程池 + SHA256 去重 + SQLite 持久化。5 分钟演示见 [发布说明](docs/发布说明.md)，项目讲解见 [面试总结](docs/面试总结.md)。
+
 面向 C++ 开发实习准备的 Windows 桌面工具：递归扫描目录、多线程处理文件元数据，v2.0 采用 Clean Architecture 三层架构，集成了重复文件检测、SQLite 持久化、JSON 输出和 Treemap 可视化。
 
 ---
